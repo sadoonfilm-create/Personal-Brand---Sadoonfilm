@@ -292,9 +292,6 @@ dialog::backdrop{background:rgba(8,7,12,.86);backdrop-filter:blur(6px)}
 .cur li::before{content:counter(c);grid-row:span 2;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--violet);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
 .cur b{font-family:var(--font-display);font-size:1.02rem}
 .cur span{color:var(--mut);font-size:.88rem}
-.cur li.feat{background:linear-gradient(90deg,rgba(244,185,66,.12),transparent);border-radius:12px;padding-inline:.6rem;border-bottom:0}
-.cur li.feat::before{background:var(--gold);color:#1b1405}
-.cur li.feat b{color:var(--gold)}
 .gate .door .btn{font-size:1.1rem;padding:.9rem 2rem}
 .gate .door small{color:var(--mut);direction:ltr}
 .fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:2rem;padding:clamp(2rem,4vw,3rem) clamp(.6rem,2vw,1.4rem) 2rem}
@@ -670,9 +667,8 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
         <li><b data-t="c2h">المونتاج بالذكاء الاصطناعي</b><span data-t="c2p">التفريغ والترجمة الآلية، اكتشاف المشاهد، والقص الذكي.</span></li>
         <li><b data-t="c3h">الصوت والصورة بالذكاء الاصطناعي</b><span data-t="c3p">تنظيف الصوت، التعليق الصوتي، رفع الجودة، ومطابقة الألوان.</span></li>
         <li><b data-t="c4h">صناعة المحتوى بالذكاء الاصطناعي</b><span data-t="c4p">الأفكار والسكربت، وتوليد اللقطات والصور، ونشر أسرع.</span></li>
-        <li class="feat"><b data-t="c5h">دورة احتراف نشمي</b><span data-t="c5p">من التثبيت إلى الاحتراف: تشغيل الوكلاء التسعة، ربط الأدوات، بناء ملف الهوية، والخطة الشهرية.</span></li>
       </ol>
-      <a class="btn btn-gold" id="gateLink" href="#gateway" target="_blank" rel="noopener" data-t="g_b">ادخل الأكاديمية ↗</a>
+      <a class="btn btn-gold" id="gateLink" href="#gateway" target="_blank" rel="noopener" data-t="g_b">ادخل الأكاديمية</a>
       <small id="gateUrl"></small>
     </div>
   </div>
@@ -778,8 +774,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
     c2h:"AI-assisted editing",c2p:"Automatic transcription and subtitles, scene detection and smart cutting.",
     c3h:"AI for sound and image",c3p:"Audio cleanup, voiceover, upscaling and color matching.",
     c4h:"AI for content creation",c4p:"Ideas and scripts, generated shots and images, and faster publishing.",
-    c5h:"Nashmi Pro course",c5p:"From setup to mastery: running the nine agents, connecting the tools, building your brand file and the monthly plan.",
-    g_b:"Enter the academy ↗",
+    g_b:"Enter the academy",
     ft_p:"Video editor with over 12 years of experience.<br>Stories told to be felt.",
     fc1:"Services",fc2:"Work",fc3:"Contact",fs1:"Editing & short films",fs2:"Personal training",fs3:"Nashmi platform",fs4:"Sadoon's private library",fs5:"Nashmi Academy",fwa:"WhatsApp",
     fbar:"© 2026 Sadoon · Video Editor"
@@ -951,7 +946,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
     $("#trainWa").href=wa(L("السلام عليكم سعدون، أبغى أستفسر عن التدريب الشخصي في المونتاج.","Hi Sadoon, I'd like to ask about your one-on-one editing training."));
     var gl=$("#gateLink");
     if(GATEWAY_URL){gl.href=GATEWAY_URL;$("#gateUrl").textContent=GATEWAY_URL.replace(/^https?:\/\//,"")}
-    else{gl.removeAttribute("target");gl.href="#contact";$("#gateUrl").textContent=L("رابط الأكاديمية يُضاف هنا","The academy link goes here")}
+    else{gl.removeAttribute("href");gl.removeAttribute("target");gl.removeAttribute("rel");gl.setAttribute("role","button");gl.setAttribute("aria-disabled","true");$("#gateUrl").textContent=""}
   }
 
   /* language switch */
