@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="img/logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="سعدون · محرر فيديو">
-<meta property="og:description" content="نروي قصصاً تحاكي الشعور. أعمال، خدمات، تدريب شخصي، وأكاديمية سعدون فيلم.">
+<meta property="og:description" content="نروي قصصاً تحاكي الشعور. أعمال، خدمات، تدريب شخصي، منصة نشمي، وأكاديمية نشمي.">
 <meta property="og:image" content="https://sadoonfilm.vercel.app/img/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -244,6 +244,8 @@ dialog::backdrop{background:rgba(8,7,12,.86);backdrop-filter:blur(6px)}
 .svc h3{font-size:1.4rem}
 .svc p{color:var(--mut);font-size:.96rem}
 .svc a.lnk{margin-top:auto;color:var(--gold);font-weight:600}
+.svc-tag{align-self:flex-start;font-size:.78rem;font-weight:500;color:var(--gold);border:1px solid rgba(244,185,66,.4);border-radius:999px;padding:.1rem .75rem}
+.svc .svc-sub{color:#e6e1f3;font-weight:500;margin-top:-.4rem}
 
 /* training */
 .train{background:linear-gradient(180deg,var(--ink),#171230)}
@@ -290,6 +292,9 @@ dialog::backdrop{background:rgba(8,7,12,.86);backdrop-filter:blur(6px)}
 .cur li::before{content:counter(c);grid-row:span 2;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--violet);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
 .cur b{font-family:var(--font-display);font-size:1.02rem}
 .cur span{color:var(--mut);font-size:.88rem}
+.cur li.feat{background:linear-gradient(90deg,rgba(244,185,66,.12),transparent);border-radius:12px;padding-inline:.6rem;border-bottom:0}
+.cur li.feat::before{background:var(--gold);color:#1b1405}
+.cur li.feat b{color:var(--gold)}
 .gate .door .btn{font-size:1.1rem;padding:.9rem 2rem}
 .gate .door small{color:var(--mut);direction:ltr}
 .fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:2rem;padding:clamp(2rem,4vw,3rem) clamp(.6rem,2vw,1.4rem) 2rem}
@@ -462,7 +467,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
   <a href="#services" data-t="n_services">الخدمات</a>
   <a href="#training" data-t="n_training">التدريب</a>
   <a href="#contact" data-t="n_contact">تواصل</a>
-  <a href="#gateway" data-t="n_gate2">أكاديمية سعدون فيلم</a>
+  <a href="#gateway" data-t="n_gate2">أكاديمية نشمي</a>
 </div>
 
 <main>
@@ -586,10 +591,12 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
         <a class="lnk" href="#training" data-t="sv1l">تفاصيل التدريب ←</a>
       </article>
       <article>
-        <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="22" r="4"/><path d="M16 14a11 11 0 0 0 0 16M32 14a11 11 0 0 1 0 16M10 8a19 19 0 0 0 0 28M38 8a19 19 0 0 1 0 28M24 26v14M18 40h12"/></svg></div>
-        <h3 data-t="sv2h">تأسيس مركز إعلامي</h3>
-        <p data-t="sv2p">أساعد الجهات على بناء مركزها الإعلامي من الصفر: الفريق، المعدات، سير العمل، والهوية المرئية للمحتوى، حتى يصير الإنتاج من داخل الجهة.</p>
-        <a class="lnk" href="#contact" data-t="sv2l">ابدأ التأسيس ←</a>
+        <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="12" r="4"/><circle cx="11" cy="24" r="4"/><circle cx="37" cy="24" r="4"/><circle cx="17" cy="38" r="4"/><circle cx="31" cy="38" r="4"/><path d="M24 16v6M15 24h18M14 27l2 7M34 27l-2 7M21 38h6"/></svg></div>
+        <span class="svc-tag" data-t="sv2t">منصة رقمية · ٩ وكلاء</span>
+        <h3 data-t="sv2h">منصة نشمي</h3>
+        <p class="svc-sub" data-t="sv2s">فريق رقمي من ٩ وكلاء ذكاء اصطناعي في السوشال ميديا</p>
+        <p data-t="sv2p">فريق سوشال ميديا كامل يشتغل داخل حسابك في Claude: يبني الهوية، وينتج المحتوى، وينشره، ويحلله، ويدير الرسائل والتعليقات. وأنت تعتمد فقط، فلا نشر ولا رد ولا صرف بدون موافقتك.</p>
+        <a class="lnk" href="https://nshmyai.com/#pricing" target="_blank" rel="noopener" data-t="sv2l">تعرّف على نشمي وباقاته ↗</a>
       </article>
       <article>
         <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40V10M14 40V10M8 10h6M8 40h32M21 40V14l6-2 7 26M22 20l6-2"/></svg></div>
@@ -649,7 +656,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
   <div class="gate" id="gateway">
     <div>
       <div class="g-tag" data-t="g_tag">الموقع الثاني · منصة تعليمية</div>
-      <h2 data-t="g_h">أكاديمية<br><em>سعدون فيلم</em></h2>
+      <h2 data-t="g_h">أكاديمية<br><em>نشمي</em></h2>
       <p data-t="g_p">مناهج تعليمية في المونتاج، وفي استخدام الذكاء الاصطناعي داخل المونتاج، من واقع ١٢ سنة في غرفة المونتاج.</p>
       <div class="ai">
         <h3 data-t="g_aih">وش هو الذكاء الاصطناعي في المونتاج؟</h3>
@@ -663,6 +670,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
         <li><b data-t="c2h">المونتاج بالذكاء الاصطناعي</b><span data-t="c2p">التفريغ والترجمة الآلية، اكتشاف المشاهد، والقص الذكي.</span></li>
         <li><b data-t="c3h">الصوت والصورة بالذكاء الاصطناعي</b><span data-t="c3p">تنظيف الصوت، التعليق الصوتي، رفع الجودة، ومطابقة الألوان.</span></li>
         <li><b data-t="c4h">صناعة المحتوى بالذكاء الاصطناعي</b><span data-t="c4p">الأفكار والسكربت، وتوليد اللقطات والصور، ونشر أسرع.</span></li>
+        <li class="feat"><b data-t="c5h">دورة احتراف نشمي</b><span data-t="c5p">من التثبيت إلى الاحتراف: تشغيل الوكلاء التسعة، ربط الأدوات، بناء ملف الهوية، والخطة الشهرية.</span></li>
       </ol>
       <a class="btn btn-gold" id="gateLink" href="#gateway" target="_blank" rel="noopener" data-t="g_b">ادخل الأكاديمية ↗</a>
       <small id="gateUrl"></small>
@@ -686,9 +694,9 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
       <ul>
         <li><a href="#process" data-t="fs1">المونتاج والأفلام القصيرة</a></li>
         <li><a href="#training" data-t="fs2">التدريب الشخصي</a></li>
-        <li><a href="#services" data-t="fs3">تأسيس مركز إعلامي</a></li>
+        <li><a href="https://nshmyai.com/#pricing" target="_blank" rel="noopener" data-t="fs3">منصة نشمي</a></li>
         <li><a href="#services" data-t="fs4">مكتبة سعدون الخاصة</a></li>
-        <li><a href="#gateway" data-t="fs5">أكاديمية سعدون فيلم</a></li>
+        <li><a href="#gateway" data-t="fs5">أكاديمية نشمي</a></li>
       </ul>
     </div>
     <div class="fcol">
@@ -715,7 +723,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
 <script>
 (function(){
   /* ---- إعدادات قابلة للتعديل ---- */
-  var GATEWAY_URL = "";               // رابط أكاديمية سعدون فيلم، مثال: "https://example.com"
+  var GATEWAY_URL = "";               // رابط أكاديمية نشمي، مثال: "https://example.com"
   var WA = "966509393037";
   var FEATURED = ["haramain","hajj","rajhi"];
   var DRIVE = "https://drive.google.com/file/d/";
@@ -725,7 +733,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
   /* ---- English copy ---- */
   var EN = {
     brand:"Sadoon",
-    n_about:"About",n_services:"Services",n_works:"Work",n_training:"Training",n_contact:"Contact",n_gate:"Academy ↗",n_gate2:"Sadoon Film Academy",n_process:"How I work",
+    n_about:"About",n_services:"Services",n_works:"Work",n_training:"Training",n_contact:"Contact",n_gate:"Academy ↗",n_gate2:"Nashmi Academy",n_process:"How I work",
     who1:"Sadoon",who2:"Video Editor",
     h1:"Stories told<br>to be <em>felt</em>",
     sub:"Editing and short films for institutions and brands.<br>To me, editing isn't cut and paste. It's the engineering of emotion.",
@@ -749,7 +757,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
     sv_h:"Experience turned into <em>pioneering solutions</em>",
     sv_k:"Built on years of hands-on practice, a set of creative services that help projects take shape and strengthen the value of a brand.",
     sv1h:"Personal training",sv1p:"One-on-one sessions to sharpen your editing, visual storytelling and content creation skills.",sv1l:"Training details →",
-    sv2h:"Media center setup",sv2p:"I help organizations build their media center from the ground up: the team, the equipment, the workflow and the visual identity of their content, so production happens in-house.",sv2l:"Start your setup →",
+    sv2t:"Digital platform · 9 agents",sv2h:"Nashmi platform",sv2s:"A digital team of 9 AI agents for social media",sv2p:"A complete social media team that works inside your Claude account: it builds your brand identity, produces content, publishes it, analyzes results and handles messages and comments. You only approve: nothing is posted, answered or spent without your consent.",sv2l:"Explore Nashmi and its plans ↗",
     sv3h:"Sadoon's private library",sv3p:"My personal library of the resources and tools I rely on in my work, shared with editors and content creators.",sv3l:"Ask about the library →",
     tr_h:"Learn editing from <em>the edit suite</em>",
     tr_p:"One-on-one sessions with me, drawn from 12 years and dozens of projects. We work on your own footage, and you leave every session with something you can apply the same day.",
@@ -761,7 +769,7 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
     t3h:"Color & sound",t3p:"Correction and grading, sound design, and music that serves the shot.",
     t4h:"Content creation",t4p:"Turning editing into an ongoing practice: ideas, a content identity, and preparing files for publishing.",
     bd_h:"Have an idea that deserves to be felt?",bd_p:"Available for new projects · Saudi Arabia and remote",bd_b1:"Request your project",
-    g_tag:"Second site · Learning platform",g_h:"Sadoon Film<br><em>Academy</em>",
+    g_tag:"Second site · Learning platform",g_h:"Nashmi<br><em>Academy</em>",
     g_p:"Courses in video editing, and in using AI inside the edit, built on 12 years in the edit suite.",
     g_aih:"What is AI in video editing?",
     g_aip:"Software that learns from millions of examples, so it can listen, see and suggest. In editing it saves hours of repetitive work: transcription, subtitles, audio cleanup, cut suggestions, upscaling, and generating shots and images. The most important decision stays with the editor: what the viewer should feel.",
@@ -770,9 +778,10 @@ html[dir="ltr"].motion .beliefs div::after{transform-origin:left}
     c2h:"AI-assisted editing",c2p:"Automatic transcription and subtitles, scene detection and smart cutting.",
     c3h:"AI for sound and image",c3p:"Audio cleanup, voiceover, upscaling and color matching.",
     c4h:"AI for content creation",c4p:"Ideas and scripts, generated shots and images, and faster publishing.",
+    c5h:"Nashmi Pro course",c5p:"From setup to mastery: running the nine agents, connecting the tools, building your brand file and the monthly plan.",
     g_b:"Enter the academy ↗",
     ft_p:"Video editor with over 12 years of experience.<br>Stories told to be felt.",
-    fc1:"Services",fc2:"Work",fc3:"Contact",fs1:"Editing & short films",fs2:"Personal training",fs3:"Media center setup",fs4:"Sadoon's private library",fs5:"Sadoon Film Academy",fwa:"WhatsApp",
+    fc1:"Services",fc2:"Work",fc3:"Contact",fs1:"Editing & short films",fs2:"Personal training",fs3:"Nashmi platform",fs4:"Sadoon's private library",fs5:"Nashmi Academy",fwa:"WhatsApp",
     fbar:"© 2026 Sadoon · Video Editor"
   };
 
